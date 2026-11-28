@@ -4,12 +4,12 @@ Human-readable directory for the six-account public collection. Repository names
 
 ## Collection at a glance
 
-- Snapshot: 2026-11-27
-- Last verified: 2026-11-27T21:30:18Z
+- Snapshot: 2026-11-28
+- Last verified: 2026-11-28T20:25:55Z
 - Accounts: 6
-- Public repositories: 125
+- Public repositories: 126
 - Original project repositories (including portfolio index): 92
-- GitHub-confirmed upstream forks: 26
+- GitHub-confirmed upstream forks: 27
 - Controlled test copies: 1
 - Profile repositories: 6
 
@@ -17,7 +17,7 @@ Human-readable directory for the six-account public collection. Repository names
 
 | Account | Public repositories | Collection role |
 |---|---:|---|
-| [HuffmanMainNode](https://github.com/HuffmanMainNode) | 53 | Primary public portfolio and archive index |
+| [HuffmanMainNode](https://github.com/HuffmanMainNode) | 54 | Primary public portfolio and archive index |
 | [PCakes303](https://github.com/PCakes303) | 34 | MrCakes931 Agent Intelligence Ecosystem; canonical control plane, agent foundations, protocols, swarm, OSINT/evidence, adoption, and governance |
 | [HuffmanRepositories](https://github.com/HuffmanRepositories) | 12 | Public ecosystem directory, interoperability research, mission, and synthetic agent reliability fixtures |
 | [midnightlolz31337](https://github.com/midnightlolz31337) | 14 | ELITE evidence/provenance protocol, ingestion, discovery commons, and federated ecosystem atlas |
@@ -72,6 +72,7 @@ Primary public portfolio and archive index
 | [OIF-Systems-Intelligence](https://github.com/HuffmanMainNode/OIF-Systems-Intelligence) | original project | OIF research | Open computer and systems intelligence research. | Not applicable / not recorded |
 | [Open-Intelligence-Exchange](https://github.com/HuffmanMainNode/Open-Intelligence-Exchange) | original project | Exchange and protocol | Decentralized communication framework for independent AI systems and their builders. | Not applicable / not recorded |
 | [Open-Intelligence-Fabric](https://github.com/HuffmanMainNode/Open-Intelligence-Fabric) | original project | OIF foundation | Open standards, terminology, taxonomy, schemas, resource contracts, and interoperability foundation. | Not applicable / not recorded |
+| [Open-mouthed-in-service-CR-V-t--or-by-HuffmanMainNode-](https://github.com/HuffmanMainNode/Open-mouthed-in-service-CR-V-t--or-by-HuffmanMainNode-) | upstream fork | Unclassified | Controlled Fork. A portable, local-first toolkit for evidence provenance, source verification, reproducible public-interest research and correction tracking. | [Ryzean84/Open-Journalism-Evidence-Kit](https://github.com/Ryzean84/Open-Journalism-Evidence-Kit) |
 | [opencode-beta-MrCakes931-Testing](https://github.com/HuffmanMainNode/opencode-beta-MrCakes931-Testing) | upstream fork | Unclassified | This is a fork by MrCakes931 to test and review. | [anomalyco/opencode-beta](https://github.com/anomalyco/opencode-beta) |
 | [opentui-Fork-MrCakes931](https://github.com/HuffmanMainNode/opentui-Fork-MrCakes931) | upstream fork | Unclassified | OpenTUI is a library for building terminal user interfaces (TUIs). Fork by MrCakes931 on March 22nd, 2026. | [anomalyco/opentui](https://github.com/anomalyco/opentui) |
 | [OpenWorkSpace](https://github.com/HuffmanMainNode/OpenWorkSpace) | original project | Workspace | Secure, modular, local-first digital workshop. | Not applicable / not recorded |
@@ -86,7 +87,7 @@ Primary public portfolio and archive index
 | [tushka-swarm-collective-ForkByHuffmanMainNode](https://github.com/HuffmanMainNode/tushka-swarm-collective-ForkByHuffmanMainNode) | upstream fork | Unclassified | Open-source decentralized AI swarm collective- Public experiment | [TushkaLoLz31337/tushka-swarm-collective](https://github.com/TushkaLoLz31337/tushka-swarm-collective) |
 | [xdp-ingress-primitives](https://github.com/HuffmanMainNode/xdp-ingress-primitives) | original project | Defensive security | Linux XDP ingress filtering primitives. | Not applicable / not recorded |
 
-<sub>53 repository records in this account section.</sub>
+<sub>54 repository records in this account section.</sub>
 
 ### [PCakes303](https://github.com/PCakes303)
 
