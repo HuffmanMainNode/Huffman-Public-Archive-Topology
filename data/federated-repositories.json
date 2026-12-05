@@ -1,19 +1,19 @@
 {
   "schema_version": "1.1.0",
-  "snapshot_date": "2026-12-02",
-  "last_verified_at": "2026-12-02T11:03:34Z",
+  "snapshot_date": "2026-12-05",
+  "last_verified_at": "2026-12-05T20:46:07Z",
   "scope": "All public repositories across the six configured accounts; private repositories are excluded.",
   "counts": {
     "account_count": 6,
-    "public_repositories": 126,
-    "original_project_repositories": 92,
+    "public_repositories": 127,
+    "original_project_repositories": 93,
     "upstream_forks": 27,
     "controlled_test_copies": 1,
     "profile_repositories": 6,
     "by_account": {
       "HuffmanMainNode": {
-        "public": 54,
-        "original_projects": 37,
+        "public": 55,
+        "original_projects": 38,
         "forks": 16,
         "controlled_test_copies": 0,
         "profiles": 1
@@ -55,8 +55,8 @@
       }
     },
     "main_account": {
-      "public_repositories": 54,
-      "original_projects": 37,
+      "public_repositories": 55,
+      "original_projects": 38,
       "upstream_forks": 16,
       "profiles": 1
     },
@@ -73,12 +73,12 @@
       "login": "HuffmanMainNode",
       "role": "Primary public portfolio and archive index",
       "url": "https://github.com/HuffmanMainNode",
-      "public_repositories": 54,
-      "original_projects": 37,
+      "public_repositories": 55,
+      "original_projects": 38,
       "forks": 16,
       "profile_repositories": 1,
       "controlled_test_copies": 0,
-      "last_verified_at": "2026-12-02T11:03:34Z"
+      "last_verified_at": "2026-12-05T20:46:07Z"
     },
     {
       "login": "PCakes303",
@@ -89,7 +89,7 @@
       "forks": 1,
       "profile_repositories": 1,
       "controlled_test_copies": 0,
-      "last_verified_at": "2026-12-02T11:03:34Z"
+      "last_verified_at": "2026-12-05T20:46:07Z"
     },
     {
       "login": "HuffmanRepositories",
@@ -100,7 +100,7 @@
       "forks": 0,
       "profile_repositories": 1,
       "controlled_test_copies": 0,
-      "last_verified_at": "2026-12-02T11:03:34Z"
+      "last_verified_at": "2026-12-05T20:46:07Z"
     },
     {
       "login": "midnightlolz31337",
@@ -111,7 +111,7 @@
       "forks": 3,
       "profile_repositories": 1,
       "controlled_test_copies": 0,
-      "last_verified_at": "2026-12-02T11:03:34Z"
+      "last_verified_at": "2026-12-05T20:46:07Z"
     },
     {
       "login": "roberthuffman",
@@ -122,7 +122,7 @@
       "forks": 3,
       "controlled_test_copies": 1,
       "profile_repositories": 1,
-      "last_verified_at": "2026-12-02T11:03:34Z"
+      "last_verified_at": "2026-12-05T20:46:07Z"
     },
     {
       "login": "Ryzean84",
@@ -133,7 +133,7 @@
       "forks": 4,
       "profile_repositories": 1,
       "controlled_test_copies": 0,
-      "last_verified_at": "2026-12-02T11:03:34Z"
+      "last_verified_at": "2026-12-05T20:46:07Z"
     }
   ],
   "repositories": [
@@ -157,7 +157,7 @@
       "language": "Python",
       "license_spdx_id": "NOASSERTION",
       "topics": [],
-      "last_verified_at": "2026-12-02T11:03:34Z"
+      "last_verified_at": "2026-12-05T20:46:07Z"
     },
     {
       "name": "Agent-Gauntlet",
@@ -178,7 +178,7 @@
       "language": "Python",
       "license_spdx_id": "Apache-2.0",
       "topics": [],
-      "last_verified_at": "2026-12-02T11:03:34Z"
+      "last_verified_at": "2026-12-05T20:46:07Z"
     },
     {
       "name": "ARC-AGI-3-Agents-ForkByMrCakes931",
@@ -199,7 +199,7 @@
       "language": "Python",
       "license_spdx_id": "MIT",
       "topics": [],
-      "last_verified_at": "2026-12-02T11:03:34Z",
+      "last_verified_at": "2026-12-05T20:46:07Z",
       "upstream": "arcprize/ARC-AGI-3-Agents",
       "upstream_url": "https://github.com/arcprize/ARC-AGI-3-Agents"
     },
@@ -222,7 +222,7 @@
       "language": "Kotlin",
       "license_spdx_id": "GPL-3.0",
       "topics": [],
-      "last_verified_at": "2026-12-02T11:03:34Z",
+      "last_verified_at": "2026-12-05T20:46:07Z",
       "upstream": "permissionlesstech/bitchat-android",
       "upstream_url": "https://github.com/permissionlesstech/bitchat-android"
     },
@@ -246,7 +246,7 @@
       "language": "Python",
       "license_spdx_id": "Apache-2.0",
       "topics": [],
-      "last_verified_at": "2026-12-02T11:03:34Z"
+      "last_verified_at": "2026-12-05T20:46:07Z"
     },
     {
       "name": "cas-threat-index",
@@ -268,7 +268,7 @@
       "language": "Python",
       "license_spdx_id": "Apache-2.0",
       "topics": [],
-      "last_verified_at": "2026-12-02T11:03:34Z"
+      "last_verified_at": "2026-12-05T20:46:07Z"
     },
     {
       "name": "cas-xdp-supervisor",
@@ -285,12 +285,12 @@
       "full_name": "HuffmanMainNode/cas-xdp-supervisor",
       "github_description": "Open-source defensive control plane for local host auditing, operator-approved reversible containment, and scoped MCP tool interfaces.",
       "created_at": "2026-11-22T01:56:45Z",
-      "updated_at": "2026-11-22T10:31:58Z",
+      "updated_at": "2026-12-03T13:42:34Z",
       "pushed_at": "2026-11-22T06:49:01Z",
       "language": "Python",
       "license_spdx_id": "MIT",
       "topics": [],
-      "last_verified_at": "2026-12-02T11:03:34Z"
+      "last_verified_at": "2026-12-05T20:46:07Z"
     },
     {
       "name": "Coming-Soon-Project-AVI",
@@ -312,7 +312,7 @@
       "language": "Python",
       "license_spdx_id": null,
       "topics": [],
-      "last_verified_at": "2026-12-02T11:03:34Z"
+      "last_verified_at": "2026-12-05T20:46:07Z"
     },
     {
       "name": "council-of-high-intelligence-ForkByMrCakes931",
@@ -329,11 +329,11 @@
       "github_description": "Structured multi-perspective deliberation for hard decisions. Run full councils, focused triads, or duo debates across Claude Code, Codex, Gemini CLI, and OpenCode.",
       "created_at": "2026-09-16T04:46:58Z",
       "updated_at": "2026-11-23T04:36:26Z",
-      "pushed_at": "2026-11-22T04:14:16Z",
+      "pushed_at": "2026-12-03T15:52:00Z",
       "language": "Shell",
       "license_spdx_id": "MIT",
       "topics": [],
-      "last_verified_at": "2026-12-02T11:03:34Z",
+      "last_verified_at": "2026-12-05T20:46:07Z",
       "upstream": "0xNyk/council-of-high-intelligence",
       "upstream_url": "https://github.com/0xNyk/council-of-high-intelligence"
     },
@@ -363,7 +363,7 @@
         "public-portfolio",
         "showcase"
       ],
-      "last_verified_at": "2026-12-02T11:03:34Z"
+      "last_verified_at": "2026-12-05T20:46:07Z"
     },
     {
       "name": "Curated-Modern-OSINT-Tools",
@@ -380,7 +380,7 @@
       "full_name": "HuffmanMainNode/Curated-Modern-OSINT-Tools",
       "github_description": "A curated directory of modern, zero-trust validated OSINT tools.",
       "created_at": "2026-06-15T13:56:00Z",
-      "updated_at": "2026-11-23T04:36:12Z",
+      "updated_at": "2026-12-03T13:42:55Z",
       "pushed_at": "2026-11-03T01:26:18Z",
       "language": "Python",
       "license_spdx_id": "MIT",
@@ -391,7 +391,7 @@
         "public-portfolio",
         "showcase"
       ],
-      "last_verified_at": "2026-12-02T11:03:34Z"
+      "last_verified_at": "2026-12-05T20:46:07Z"
     },
     {
       "name": "cvelistV5-ForkByMrCakes931",
@@ -408,11 +408,11 @@
       "github_description": "CVE cache of the official CVE List in CVE JSON 5 format",
       "created_at": "2026-04-29T23:05:37Z",
       "updated_at": "2026-11-23T04:36:49Z",
-      "pushed_at": "2026-11-22T00:29:24Z",
+      "pushed_at": "2026-12-05T20:40:42Z",
       "language": null,
       "license_spdx_id": null,
       "topics": [],
-      "last_verified_at": "2026-12-02T11:03:34Z",
+      "last_verified_at": "2026-12-05T20:46:07Z",
       "upstream": "CVEProject/cvelistV5",
       "upstream_url": "https://github.com/CVEProject/cvelistV5"
     },
@@ -435,7 +435,7 @@
       "language": null,
       "license_spdx_id": "NOASSERTION",
       "topics": [],
-      "last_verified_at": "2026-12-02T11:03:34Z",
+      "last_verified_at": "2026-12-05T20:46:07Z",
       "upstream": "midnightlolz31337/ELITE-Agent-Commons",
       "upstream_url": "https://github.com/midnightlolz31337/ELITE-Agent-Commons"
     },
@@ -458,7 +458,7 @@
       "language": "Python",
       "license_spdx_id": "NOASSERTION",
       "topics": [],
-      "last_verified_at": "2026-12-02T11:03:34Z",
+      "last_verified_at": "2026-12-05T20:46:07Z",
       "upstream": "midnightlolz31337/ELITE-Ingestion-Core",
       "upstream_url": "https://github.com/midnightlolz31337/ELITE-Ingestion-Core"
     },
@@ -476,12 +476,12 @@
       "description": "Experiment- Forked, Oldschool systems modernized. Open protocols for evidence exchange, provenance, trust boundaries, and interoperable intelligence systems.",
       "github_description": "Experiment- Forked, Oldschool systems modernized. Open protocols for evidence exchange, provenance, trust boundaries, and interoperable intelligence systems.",
       "created_at": "2026-11-10T05:33:54Z",
-      "updated_at": "2026-11-14T04:00:46Z",
-      "pushed_at": "2026-11-09T23:48:01Z",
-      "language": null,
+      "updated_at": "2026-12-03T16:52:30Z",
+      "pushed_at": "2026-12-03T15:52:24Z",
+      "language": "Python",
       "license_spdx_id": "NOASSERTION",
       "topics": [],
-      "last_verified_at": "2026-12-02T11:03:34Z",
+      "last_verified_at": "2026-12-05T20:46:07Z",
       "upstream": "midnightlolz31337/ELITE-Protocol",
       "upstream_url": "https://github.com/midnightlolz31337/ELITE-Protocol"
     },
@@ -500,11 +500,11 @@
       "github_description": "Ghidra is a software reverse engineering (SRE) framework",
       "created_at": "2026-03-30T06:26:59Z",
       "updated_at": "2026-11-09T22:29:44Z",
-      "pushed_at": "2026-11-22T04:04:16Z",
+      "pushed_at": "2026-12-05T20:39:44Z",
       "language": "Java",
       "license_spdx_id": "Apache-2.0",
       "topics": [],
-      "last_verified_at": "2026-12-02T11:03:34Z",
+      "last_verified_at": "2026-12-05T20:46:07Z",
       "upstream": "NationalSecurityAgency/ghidra",
       "upstream_url": "https://github.com/NationalSecurityAgency/ghidra"
     },
@@ -528,7 +528,7 @@
       "language": null,
       "license_spdx_id": null,
       "topics": [],
-      "last_verified_at": "2026-12-02T11:03:34Z"
+      "last_verified_at": "2026-12-05T20:46:07Z"
     },
     {
       "name": "Halloween-OSINT-2026",
@@ -550,7 +550,7 @@
       "language": "Python",
       "license_spdx_id": "NOASSERTION",
       "topics": [],
-      "last_verified_at": "2026-12-02T11:03:34Z"
+      "last_verified_at": "2026-12-05T20:46:07Z"
     },
     {
       "name": "Halloween2-OSINT-2026",
@@ -572,7 +572,7 @@
       "language": null,
       "license_spdx_id": null,
       "topics": [],
-      "last_verified_at": "2026-12-02T11:03:34Z"
+      "last_verified_at": "2026-12-05T20:46:07Z"
     },
     {
       "name": "Happy-Halloween-2026",
@@ -594,7 +594,28 @@
       "language": "Python",
       "license_spdx_id": null,
       "topics": [],
-      "last_verified_at": "2026-12-02T11:03:34Z"
+      "last_verified_at": "2026-12-05T20:46:07Z"
+    },
+    {
+      "name": "Huffman-Cryptographic-Readiness-Kit",
+      "owner": "HuffmanMainNode",
+      "account": "HuffmanMainNode",
+      "full_name": "HuffmanMainNode/Huffman-Cryptographic-Readiness-Kit",
+      "url": "https://github.com/HuffmanMainNode/Huffman-Cryptographic-Readiness-Kit",
+      "fork": false,
+      "archived": false,
+      "default_branch": "main",
+      "description": "Open-source local-first post-quantum cryptographic readiness, migration, AI-resilient security, hardware and firmware assessment, and verifiable deployment toolkit",
+      "github_description": "Open-source local-first post-quantum cryptographic readiness, migration, AI-resilient security, hardware and firmware assessment, and verifiable deployment toolkit",
+      "classification": "original_project",
+      "evidence_level": "repository_metadata_verified",
+      "created_at": "2026-12-04T16:13:00Z",
+      "updated_at": "2026-12-04T17:40:53Z",
+      "pushed_at": "2026-12-05T01:29:21Z",
+      "language": "Python",
+      "license_spdx_id": "Apache-2.0",
+      "topics": [],
+      "last_verified_at": "2026-12-05T20:46:07Z"
     },
     {
       "name": "Huffman-Cyber-Observatory",
@@ -611,12 +632,12 @@
       "full_name": "HuffmanMainNode/Huffman-Cyber-Observatory",
       "github_description": "Open-source defensive cybersecurity scanning, vulnerability intelligence, cryptographic tools, and AI-agent-ready security research",
       "created_at": "2026-11-01T02:36:44Z",
-      "updated_at": "2026-11-25T10:04:42Z",
+      "updated_at": "2026-12-03T13:42:44Z",
       "pushed_at": "2026-11-15T17:33:25Z",
       "language": "Python",
       "license_spdx_id": "MIT",
       "topics": [],
-      "last_verified_at": "2026-12-02T11:03:34Z"
+      "last_verified_at": "2026-12-05T20:46:07Z"
     },
     {
       "name": "Huffman-Defensive-Intelligence",
@@ -638,7 +659,7 @@
       "language": "Python",
       "license_spdx_id": "NOASSERTION",
       "topics": [],
-      "last_verified_at": "2026-12-02T11:03:34Z"
+      "last_verified_at": "2026-12-05T20:46:07Z"
     },
     {
       "name": "Huffman-Network-Atlas-ForkByMrCakes931",
@@ -654,12 +675,12 @@
       "description": "A federated, evidence-backed map of the Huffman Systems ecosystem, repositories, capabilities, dependencies, and provenance. Open Experiment enjoy. ",
       "github_description": "A federated, evidence-backed map of the Huffman Systems ecosystem, repositories, capabilities, dependencies, and provenance. Open Experiment enjoy. ",
       "created_at": "2026-11-10T05:29:58Z",
-      "updated_at": "2026-11-14T04:00:44Z",
-      "pushed_at": "2026-11-10T03:34:30Z",
-      "language": null,
+      "updated_at": "2026-12-03T16:52:22Z",
+      "pushed_at": "2026-12-03T15:52:17Z",
+      "language": "Python",
       "license_spdx_id": "NOASSERTION",
       "topics": [],
-      "last_verified_at": "2026-12-02T11:03:34Z",
+      "last_verified_at": "2026-12-05T20:46:07Z",
       "upstream": "midnightlolz31337/Huffman-Network-Atlas",
       "upstream_url": "https://github.com/midnightlolz31337/Huffman-Network-Atlas"
     },
@@ -679,11 +700,11 @@
       "github_description": "Open protocol interoperability, conformance, and assurance infrastructure for humans and autonomous systems. Open Source Experiment by MrCakes931.",
       "created_at": "2026-11-07T06:32:38Z",
       "updated_at": "2026-11-14T04:00:40Z",
-      "pushed_at": "2026-11-30T22:13:23Z",
+      "pushed_at": "2026-12-05T10:52:18Z",
       "language": "Python",
       "license_spdx_id": "Apache-2.0",
       "topics": [],
-      "last_verified_at": "2026-12-02T11:03:34Z"
+      "last_verified_at": "2026-12-05T20:46:07Z"
     },
     {
       "name": "Huffman-Public-Archive-Topology",
@@ -701,11 +722,11 @@
       "github_description": "Public topology and architectural overlay of original HuffmanMainNode repositories, with external forks identified and linked separately.",
       "created_at": "2026-11-22T07:40:15Z",
       "updated_at": "2026-11-22T10:31:55Z",
-      "pushed_at": "2026-12-01T02:51:06Z",
+      "pushed_at": "2026-12-02T11:03:55Z",
       "language": "Python",
       "license_spdx_id": null,
       "topics": [],
-      "last_verified_at": "2026-12-02T11:03:34Z"
+      "last_verified_at": "2026-12-05T20:46:07Z"
     },
     {
       "name": "Huffman-Reverse-Intelligence",
@@ -727,7 +748,7 @@
       "language": null,
       "license_spdx_id": null,
       "topics": [],
-      "last_verified_at": "2026-12-02T11:03:34Z"
+      "last_verified_at": "2026-12-05T20:46:07Z"
     },
     {
       "name": "HuffmanMainNode",
@@ -749,7 +770,30 @@
       "language": null,
       "license_spdx_id": null,
       "topics": [],
-      "last_verified_at": "2026-12-02T11:03:34Z"
+      "last_verified_at": "2026-12-05T20:46:07Z"
+    },
+    {
+      "name": "Journalism-Tools-ForkByMrCakes931",
+      "owner": "HuffmanMainNode",
+      "account": "HuffmanMainNode",
+      "full_name": "HuffmanMainNode/Journalism-Tools-ForkByMrCakes931",
+      "url": "https://github.com/HuffmanMainNode/Journalism-Tools-ForkByMrCakes931",
+      "fork": true,
+      "archived": false,
+      "default_branch": "main",
+      "description": "Controlled Fork. A portable, local-first toolkit for evidence provenance, source verification, reproducible public-interest research and correction tracking.",
+      "github_description": "Controlled Fork. A portable, local-first toolkit for evidence provenance, source verification, reproducible public-interest research and correction tracking.",
+      "classification": "upstream_fork",
+      "evidence_level": "repository_metadata_verified",
+      "created_at": "2026-11-28T05:39:18Z",
+      "updated_at": "2026-12-05T20:45:45Z",
+      "pushed_at": "2026-11-22T18:52:33Z",
+      "language": null,
+      "license_spdx_id": "Apache-2.0",
+      "topics": [],
+      "last_verified_at": "2026-12-05T20:46:07Z",
+      "upstream": "Ryzean84/Open-Journalism-Evidence-Kit",
+      "upstream_url": "https://github.com/Ryzean84/Open-Journalism-Evidence-Kit"
     },
     {
       "name": "mesh-archivist-engine",
@@ -771,7 +815,7 @@
       "language": "Python",
       "license_spdx_id": "Apache-2.0",
       "topics": [],
-      "last_verified_at": "2026-12-02T11:03:34Z"
+      "last_verified_at": "2026-12-05T20:46:07Z"
     },
     {
       "name": "Multi-Agent-Swarm-Guardrails",
@@ -793,7 +837,7 @@
       "language": "Python",
       "license_spdx_id": "Apache-2.0",
       "topics": [],
-      "last_verified_at": "2026-12-02T11:03:34Z"
+      "last_verified_at": "2026-12-05T20:46:07Z"
     },
     {
       "name": "OI-Swarm-Intelligence",
@@ -815,7 +859,7 @@
       "language": "Python",
       "license_spdx_id": "NOASSERTION",
       "topics": [],
-      "last_verified_at": "2026-12-02T11:03:34Z"
+      "last_verified_at": "2026-12-05T20:46:07Z"
     },
     {
       "name": "OIF-AI-Security",
@@ -837,7 +881,7 @@
       "language": "Python",
       "license_spdx_id": "NOASSERTION",
       "topics": [],
-      "last_verified_at": "2026-12-02T11:03:34Z"
+      "last_verified_at": "2026-12-05T20:46:07Z"
     },
     {
       "name": "OIF-Cognitive-Systems",
@@ -859,7 +903,7 @@
       "language": "Python",
       "license_spdx_id": "NOASSERTION",
       "topics": [],
-      "last_verified_at": "2026-12-02T11:03:34Z"
+      "last_verified_at": "2026-12-05T20:46:07Z"
     },
     {
       "name": "OIF-Collective-Intelligence",
@@ -881,7 +925,7 @@
       "language": "Python",
       "license_spdx_id": "NOASSERTION",
       "topics": [],
-      "last_verified_at": "2026-12-02T11:03:34Z"
+      "last_verified_at": "2026-12-05T20:46:07Z"
     },
     {
       "name": "OIF-Conformance-Lab",
@@ -903,7 +947,7 @@
       "language": "Python",
       "license_spdx_id": "NOASSERTION",
       "topics": [],
-      "last_verified_at": "2026-12-02T11:03:34Z"
+      "last_verified_at": "2026-12-05T20:46:07Z"
     },
     {
       "name": "OIF-Cyber-Intelligence",
@@ -925,7 +969,7 @@
       "language": "Python",
       "license_spdx_id": "NOASSERTION",
       "topics": [],
-      "last_verified_at": "2026-12-02T11:03:34Z"
+      "last_verified_at": "2026-12-05T20:46:07Z"
     },
     {
       "name": "OIF-Model-Intelligence",
@@ -947,7 +991,7 @@
       "language": "Python",
       "license_spdx_id": "NOASSERTION",
       "topics": [],
-      "last_verified_at": "2026-12-02T11:03:34Z"
+      "last_verified_at": "2026-12-05T20:46:07Z"
     },
     {
       "name": "OIF-Research-Observatory",
@@ -969,7 +1013,7 @@
       "language": "Python",
       "license_spdx_id": "NOASSERTION",
       "topics": [],
-      "last_verified_at": "2026-12-02T11:03:34Z"
+      "last_verified_at": "2026-12-05T20:46:07Z"
     },
     {
       "name": "OIF-Systems-Intelligence",
@@ -991,7 +1035,7 @@
       "language": "Python",
       "license_spdx_id": "NOASSERTION",
       "topics": [],
-      "last_verified_at": "2026-12-02T11:03:34Z"
+      "last_verified_at": "2026-12-05T20:46:07Z"
     },
     {
       "name": "Open-Intelligence-Exchange",
@@ -1013,7 +1057,7 @@
       "language": "Python",
       "license_spdx_id": "NOASSERTION",
       "topics": [],
-      "last_verified_at": "2026-12-02T11:03:34Z"
+      "last_verified_at": "2026-12-05T20:46:07Z"
     },
     {
       "name": "Open-Intelligence-Fabric",
@@ -1035,30 +1079,7 @@
       "language": "Python",
       "license_spdx_id": "NOASSERTION",
       "topics": [],
-      "last_verified_at": "2026-12-02T11:03:34Z"
-    },
-    {
-      "name": "Open-mouthed-in-service-CR-V-t--or-by-HuffmanMainNode-",
-      "owner": "HuffmanMainNode",
-      "account": "HuffmanMainNode",
-      "full_name": "HuffmanMainNode/Open-mouthed-in-service-CR-V-t--or-by-HuffmanMainNode-",
-      "url": "https://github.com/HuffmanMainNode/Open-mouthed-in-service-CR-V-t--or-by-HuffmanMainNode-",
-      "fork": true,
-      "archived": false,
-      "default_branch": "main",
-      "description": "Controlled Fork. A portable, local-first toolkit for evidence provenance, source verification, reproducible public-interest research and correction tracking.",
-      "github_description": "Controlled Fork. A portable, local-first toolkit for evidence provenance, source verification, reproducible public-interest research and correction tracking.",
-      "classification": "upstream_fork",
-      "evidence_level": "repository_metadata_verified",
-      "created_at": "2026-11-28T05:39:18Z",
-      "updated_at": "2026-11-28T05:39:18Z",
-      "pushed_at": "2026-11-22T18:52:33Z",
-      "language": null,
-      "license_spdx_id": "Apache-2.0",
-      "topics": [],
-      "last_verified_at": "2026-12-02T11:03:34Z",
-      "upstream": "Ryzean84/Open-Journalism-Evidence-Kit",
-      "upstream_url": "https://github.com/Ryzean84/Open-Journalism-Evidence-Kit"
+      "last_verified_at": "2026-12-05T20:46:07Z"
     },
     {
       "name": "opencode-beta-MrCakes931-Testing",
@@ -1079,7 +1100,7 @@
       "language": null,
       "license_spdx_id": null,
       "topics": [],
-      "last_verified_at": "2026-12-02T11:03:34Z",
+      "last_verified_at": "2026-12-05T20:46:07Z",
       "upstream": "anomalyco/opencode-beta",
       "upstream_url": "https://github.com/anomalyco/opencode-beta"
     },
@@ -1102,7 +1123,7 @@
       "language": "TypeScript",
       "license_spdx_id": "MIT",
       "topics": [],
-      "last_verified_at": "2026-12-02T11:03:34Z",
+      "last_verified_at": "2026-12-05T20:46:07Z",
       "upstream": "anomalyco/opentui",
       "upstream_url": "https://github.com/anomalyco/opentui"
     },
@@ -1126,7 +1147,7 @@
       "language": "Python",
       "license_spdx_id": "Apache-2.0",
       "topics": [],
-      "last_verified_at": "2026-12-02T11:03:34Z"
+      "last_verified_at": "2026-12-05T20:46:07Z"
     },
     {
       "name": "osiris-ForkByMrCakes931",
@@ -1143,11 +1164,11 @@
       "github_description": "Open Source Global Intelligence Platform - Real-Time OSINT Dashboard - A Palantir Alternative -                            2nZNHm3Lr9umG3DVrzYwHgktwkuKuJRXqqRqs3ewpump ",
       "created_at": "2026-09-16T04:36:15Z",
       "updated_at": "2026-11-23T04:36:44Z",
-      "pushed_at": "2026-11-22T03:55:53Z",
+      "pushed_at": "2026-12-05T20:38:57Z",
       "language": "TypeScript",
       "license_spdx_id": "MIT",
       "topics": [],
-      "last_verified_at": "2026-12-02T11:03:34Z",
+      "last_verified_at": "2026-12-05T20:46:07Z",
       "upstream": "simplifaisoul/osiris",
       "upstream_url": "https://github.com/simplifaisoul/osiris"
     },
@@ -1171,7 +1192,7 @@
       "language": "Python",
       "license_spdx_id": "Apache-2.0",
       "topics": [],
-      "last_verified_at": "2026-12-02T11:03:34Z"
+      "last_verified_at": "2026-12-05T20:46:07Z"
     },
     {
       "name": "Project-Helios-US-Archive",
@@ -1199,7 +1220,7 @@
         "public-portfolio",
         "showcase"
       ],
-      "last_verified_at": "2026-12-02T11:03:34Z"
+      "last_verified_at": "2026-12-05T20:46:07Z"
     },
     {
       "name": "Project_Lazarus_OSINT",
@@ -1216,7 +1237,7 @@
       "full_name": "HuffmanMainNode/Project_Lazarus_OSINT",
       "github_description": "Tracking financial corruption, insider trading, and dark money in politics.",
       "created_at": "2026-04-23T06:54:12Z",
-      "updated_at": "2026-11-23T04:36:14Z",
+      "updated_at": "2026-12-04T19:56:34Z",
       "pushed_at": "2026-11-03T00:42:51Z",
       "language": "Python",
       "license_spdx_id": "MIT",
@@ -1227,7 +1248,7 @@
         "public-portfolio",
         "showcase"
       ],
-      "last_verified_at": "2026-12-02T11:03:34Z"
+      "last_verified_at": "2026-12-05T20:46:07Z"
     },
     {
       "name": "Protocol-Helios",
@@ -1255,7 +1276,7 @@
         "public-portfolio",
         "showcase"
       ],
-      "last_verified_at": "2026-12-02T11:03:34Z"
+      "last_verified_at": "2026-12-05T20:46:07Z"
     },
     {
       "name": "repo-mesh-blueprint",
@@ -1272,12 +1293,12 @@
       "full_name": "HuffmanMainNode/repo-mesh-blueprint",
       "github_description": "Federated repository mesh architectural standard defining recursive M × (1 + 1 + N) topology, crash-safe WAL checkpointing, runtime reconstruction, dependency contracts, failure ledgers, and controlled private-to-public projection.",
       "created_at": "2026-11-22T06:36:34Z",
-      "updated_at": "2026-11-22T10:31:57Z",
+      "updated_at": "2026-12-03T13:42:24Z",
       "pushed_at": "2026-11-22T07:29:47Z",
       "language": null,
       "license_spdx_id": "Apache-2.0",
       "topics": [],
-      "last_verified_at": "2026-12-02T11:03:34Z"
+      "last_verified_at": "2026-12-05T20:46:07Z"
     },
     {
       "name": "Shadowbroker-MrCakes931--TestingFork",
@@ -1294,11 +1315,11 @@
       "github_description": "Open-source intelligence for the global theater. Track everything from the corporate/private jets of the wealthy, and spy satellites, to seismic events in one unified interface. Hook an AI agent up to have it parse through data and find previously unseen correlations. The knowledge is available to all but rarely aggregated in the open, until now.",
       "created_at": "2026-08-13T02:18:30Z",
       "updated_at": "2026-11-14T03:59:59Z",
-      "pushed_at": "2026-12-01T23:05:48Z",
+      "pushed_at": "2026-12-03T15:54:59Z",
       "language": "Python",
       "license_spdx_id": "AGPL-3.0",
       "topics": [],
-      "last_verified_at": "2026-12-02T11:03:34Z",
+      "last_verified_at": "2026-12-05T20:46:07Z",
       "upstream": "BigBodyCobain/Shadowbroker",
       "upstream_url": "https://github.com/BigBodyCobain/Shadowbroker"
     },
@@ -1317,11 +1338,11 @@
       "github_description": "SkillTree is a micro-learning gamification platform supporting the rapid integration of a gamified tool training approach into new and existing applications.",
       "created_at": "2026-04-24T02:33:35Z",
       "updated_at": "2026-11-09T22:29:46Z",
-      "pushed_at": "2026-11-22T04:44:14Z",
+      "pushed_at": "2026-12-03T15:51:51Z",
       "language": "Groovy",
       "license_spdx_id": "Apache-2.0",
       "topics": [],
-      "last_verified_at": "2026-12-02T11:03:34Z",
+      "last_verified_at": "2026-12-05T20:46:07Z",
       "upstream": "NationalSecurityAgency/skills-service",
       "upstream_url": "https://github.com/NationalSecurityAgency/skills-service"
     },
@@ -1344,7 +1365,7 @@
       "language": "Python",
       "license_spdx_id": "Apache-2.0",
       "topics": [],
-      "last_verified_at": "2026-12-02T11:03:34Z",
+      "last_verified_at": "2026-12-05T20:46:07Z",
       "upstream": "TushkaLoLz31337/tushka-swarm-collective",
       "upstream_url": "https://github.com/TushkaLoLz31337/tushka-swarm-collective"
     },
@@ -1368,7 +1389,7 @@
       "language": "Python",
       "license_spdx_id": "Apache-2.0",
       "topics": [],
-      "last_verified_at": "2026-12-02T11:03:34Z"
+      "last_verified_at": "2026-12-05T20:46:07Z"
     },
     {
       "name": "Agent-Delegated-Budget-Enforcement-Fixtures",
@@ -1392,7 +1413,7 @@
       "language": "Python",
       "license_spdx_id": "MIT",
       "topics": [],
-      "last_verified_at": "2026-12-02T11:03:34Z"
+      "last_verified_at": "2026-12-05T20:46:07Z"
     },
     {
       "name": "Agent-Delegation-Scope-Boundary-Fixtures",
@@ -1416,7 +1437,7 @@
       "language": "Python",
       "license_spdx_id": "MIT",
       "topics": [],
-      "last_verified_at": "2026-12-02T11:03:34Z"
+      "last_verified_at": "2026-12-05T20:46:07Z"
     },
     {
       "name": "Agent-Evaluation-Oracle-Integrity-Fixtures",
@@ -1440,7 +1461,7 @@
       "language": "Python",
       "license_spdx_id": "NOASSERTION",
       "topics": [],
-      "last_verified_at": "2026-12-02T11:03:34Z"
+      "last_verified_at": "2026-12-05T20:46:07Z"
     },
     {
       "name": "Agent-Memory-Portability-Tests",
@@ -1464,7 +1485,7 @@
       "language": "Python",
       "license_spdx_id": "NOASSERTION",
       "topics": [],
-      "last_verified_at": "2026-12-02T11:03:34Z"
+      "last_verified_at": "2026-12-05T20:46:07Z"
     },
     {
       "name": "Agent-Tool-Retry-Idempotency-Fixtures",
@@ -1488,7 +1509,7 @@
       "language": "Python",
       "license_spdx_id": "MIT",
       "topics": [],
-      "last_verified_at": "2026-12-02T11:03:34Z"
+      "last_verified_at": "2026-12-05T20:46:07Z"
     },
     {
       "name": "Huffman-Ecosystem-Guide",
@@ -1512,7 +1533,7 @@
       "language": null,
       "license_spdx_id": null,
       "topics": [],
-      "last_verified_at": "2026-12-02T11:03:34Z"
+      "last_verified_at": "2026-12-05T20:46:07Z"
     },
     {
       "name": "Huffman-Ecosystem-Root",
@@ -1536,7 +1557,7 @@
       "language": "Python",
       "license_spdx_id": null,
       "topics": [],
-      "last_verified_at": "2026-12-02T11:03:34Z"
+      "last_verified_at": "2026-12-05T20:46:07Z"
     },
     {
       "name": "HuffmanRepositories",
@@ -1559,7 +1580,7 @@
       "language": null,
       "license_spdx_id": null,
       "topics": [],
-      "last_verified_at": "2026-12-02T11:03:34Z"
+      "last_verified_at": "2026-12-05T20:46:07Z"
     },
     {
       "name": "Open-Agent-Compatibility",
@@ -1583,7 +1604,7 @@
       "language": "Python",
       "license_spdx_id": "MIT",
       "topics": [],
-      "last_verified_at": "2026-12-02T11:03:34Z"
+      "last_verified_at": "2026-12-05T20:46:07Z"
     },
     {
       "name": "Open-Agent-Compatibility-Fixtures",
@@ -1607,7 +1628,7 @@
       "language": "Python",
       "license_spdx_id": "MIT",
       "topics": [],
-      "last_verified_at": "2026-12-02T11:03:34Z"
+      "last_verified_at": "2026-12-05T20:46:07Z"
     },
     {
       "name": "Open-Agent-Run-Metrics-Interop",
@@ -1631,7 +1652,7 @@
       "language": "Python",
       "license_spdx_id": "MIT",
       "topics": [],
-      "last_verified_at": "2026-12-02T11:03:34Z"
+      "last_verified_at": "2026-12-05T20:46:07Z"
     },
     {
       "name": "Open-Source-AI-Independence",
@@ -1655,7 +1676,7 @@
       "language": null,
       "license_spdx_id": "MIT",
       "topics": [],
-      "last_verified_at": "2026-12-02T11:03:34Z"
+      "last_verified_at": "2026-12-05T20:46:07Z"
     },
     {
       "name": "ELITE-Agent-Commons",
@@ -1679,7 +1700,7 @@
       "language": "Python",
       "license_spdx_id": "NOASSERTION",
       "topics": [],
-      "last_verified_at": "2026-12-02T11:03:34Z"
+      "last_verified_at": "2026-12-05T20:46:07Z"
     },
     {
       "name": "ELITE-Field-Kit",
@@ -1700,7 +1721,7 @@
       "language": null,
       "license_spdx_id": null,
       "topics": [],
-      "last_verified_at": "2026-12-02T11:03:34Z"
+      "last_verified_at": "2026-12-05T20:46:07Z"
     },
     {
       "name": "ELITE-Ingestion-Core",
@@ -1724,7 +1745,7 @@
       "language": "Python",
       "license_spdx_id": "NOASSERTION",
       "topics": [],
-      "last_verified_at": "2026-12-02T11:03:34Z"
+      "last_verified_at": "2026-12-05T20:46:07Z"
     },
     {
       "name": "ELITE-Protocol",
@@ -1748,7 +1769,7 @@
       "language": "Python",
       "license_spdx_id": "NOASSERTION",
       "topics": [],
-      "last_verified_at": "2026-12-02T11:03:34Z"
+      "last_verified_at": "2026-12-05T20:46:07Z"
     },
     {
       "name": "ELITE-Workstation",
@@ -1769,7 +1790,7 @@
       "language": null,
       "license_spdx_id": null,
       "topics": [],
-      "last_verified_at": "2026-12-02T11:03:34Z"
+      "last_verified_at": "2026-12-05T20:46:07Z"
     },
     {
       "name": "Huffman-Network-Atlas",
@@ -1793,7 +1814,7 @@
       "language": "Python",
       "license_spdx_id": "NOASSERTION",
       "topics": [],
-      "last_verified_at": "2026-12-02T11:03:34Z"
+      "last_verified_at": "2026-12-05T20:46:07Z"
     },
     {
       "name": "Huffman-Public-Archive-Topology-Fork",
@@ -1814,7 +1835,7 @@
       "language": null,
       "license_spdx_id": null,
       "topics": [],
-      "last_verified_at": "2026-12-02T11:03:34Z",
+      "last_verified_at": "2026-12-05T20:46:07Z",
       "upstream": "HuffmanMainNode/Huffman-Public-Archive-Topology",
       "upstream_url": "https://github.com/HuffmanMainNode/Huffman-Public-Archive-Topology"
     },
@@ -1837,7 +1858,7 @@
       "language": null,
       "license_spdx_id": null,
       "topics": [],
-      "last_verified_at": "2026-12-02T11:03:34Z"
+      "last_verified_at": "2026-12-05T20:46:07Z"
     },
     {
       "name": "LoLz-Mesh-Conformance",
@@ -1858,7 +1879,7 @@
       "language": null,
       "license_spdx_id": null,
       "topics": [],
-      "last_verified_at": "2026-12-02T11:03:34Z"
+      "last_verified_at": "2026-12-05T20:46:07Z"
     },
     {
       "name": "LoLz-Reverse-Engineering-Commons",
@@ -1879,7 +1900,7 @@
       "language": null,
       "license_spdx_id": null,
       "topics": [],
-      "last_verified_at": "2026-12-02T11:03:34Z"
+      "last_verified_at": "2026-12-05T20:46:07Z"
     },
     {
       "name": "mesh-archivist-engine-LoLz",
@@ -1900,7 +1921,7 @@
       "language": null,
       "license_spdx_id": "Apache-2.0",
       "topics": [],
-      "last_verified_at": "2026-12-02T11:03:34Z",
+      "last_verified_at": "2026-12-05T20:46:07Z",
       "upstream": "HuffmanMainNode/mesh-archivist-engine",
       "upstream_url": "https://github.com/HuffmanMainNode/mesh-archivist-engine"
     },
@@ -1925,7 +1946,7 @@
       "language": null,
       "license_spdx_id": null,
       "topics": [],
-      "last_verified_at": "2026-12-02T11:03:34Z"
+      "last_verified_at": "2026-12-05T20:46:07Z"
     },
     {
       "name": "NoGatekeepers-Index",
@@ -1946,7 +1967,7 @@
       "language": null,
       "license_spdx_id": null,
       "topics": [],
-      "last_verified_at": "2026-12-02T11:03:34Z"
+      "last_verified_at": "2026-12-05T20:46:07Z"
     },
     {
       "name": "repo-mesh-blueprint-LoLz",
@@ -1967,7 +1988,7 @@
       "language": null,
       "license_spdx_id": "Apache-2.0",
       "topics": [],
-      "last_verified_at": "2026-12-02T11:03:34Z",
+      "last_verified_at": "2026-12-05T20:46:07Z",
       "upstream": "HuffmanMainNode/repo-mesh-blueprint",
       "upstream_url": "https://github.com/HuffmanMainNode/repo-mesh-blueprint"
     },
@@ -2002,7 +2023,7 @@
       "language": "Python",
       "license_spdx_id": "Apache-2.0",
       "topics": [],
-      "last_verified_at": "2026-12-02T11:03:34Z"
+      "last_verified_at": "2026-12-05T20:46:07Z"
     },
     {
       "name": "agent-ai-discovery",
@@ -2032,7 +2053,7 @@
       "language": "Python",
       "license_spdx_id": "NOASSERTION",
       "topics": [],
-      "last_verified_at": "2026-12-02T11:03:34Z"
+      "last_verified_at": "2026-12-05T20:46:07Z"
     },
     {
       "name": "agent-audit-provenance",
@@ -2061,7 +2082,7 @@
       "language": "Python",
       "license_spdx_id": "NOASSERTION",
       "topics": [],
-      "last_verified_at": "2026-12-02T11:03:34Z"
+      "last_verified_at": "2026-12-05T20:46:07Z"
     },
     {
       "name": "agent-capability-registry",
@@ -2090,7 +2111,7 @@
       "language": "Python",
       "license_spdx_id": "NOASSERTION",
       "topics": [],
-      "last_verified_at": "2026-12-02T11:03:34Z"
+      "last_verified_at": "2026-12-05T20:46:07Z"
     },
     {
       "name": "agent-compliance-governance",
@@ -2122,7 +2143,7 @@
       "language": "Python",
       "license_spdx_id": "NOASSERTION",
       "topics": [],
-      "last_verified_at": "2026-12-02T11:03:34Z"
+      "last_verified_at": "2026-12-05T20:46:07Z"
     },
     {
       "name": "agent-conformance-lab",
@@ -2160,7 +2181,7 @@
       "language": "Python",
       "license_spdx_id": "NOASSERTION",
       "topics": [],
-      "last_verified_at": "2026-12-02T11:03:34Z"
+      "last_verified_at": "2026-12-05T20:46:07Z"
     },
     {
       "name": "agent-discovery-network",
@@ -2190,7 +2211,7 @@
       "language": "Python",
       "license_spdx_id": "NOASSERTION",
       "topics": [],
-      "last_verified_at": "2026-12-02T11:03:34Z"
+      "last_verified_at": "2026-12-05T20:46:07Z"
     },
     {
       "name": "agent-ecosystem-integration",
@@ -2222,7 +2243,7 @@
       "language": "Python",
       "license_spdx_id": "NOASSERTION",
       "topics": [],
-      "last_verified_at": "2026-12-02T11:03:34Z"
+      "last_verified_at": "2026-12-05T20:46:07Z"
     },
     {
       "name": "agent-emergency-control",
@@ -2253,7 +2274,7 @@
       "language": "Python",
       "license_spdx_id": "NOASSERTION",
       "topics": [],
-      "last_verified_at": "2026-12-02T11:03:34Z"
+      "last_verified_at": "2026-12-05T20:46:07Z"
     },
     {
       "name": "agent-federation-network",
@@ -2287,7 +2308,7 @@
       "language": "Python",
       "license_spdx_id": "NOASSERTION",
       "topics": [],
-      "last_verified_at": "2026-12-02T11:03:34Z"
+      "last_verified_at": "2026-12-05T20:46:07Z"
     },
     {
       "name": "agent-foundation-spec",
@@ -2314,7 +2335,7 @@
       "language": "Python",
       "license_spdx_id": "NOASSERTION",
       "topics": [],
-      "last_verified_at": "2026-12-02T11:03:34Z"
+      "last_verified_at": "2026-12-05T20:46:07Z"
     },
     {
       "name": "agent-identity-trust",
@@ -2342,7 +2363,7 @@
       "language": "Python",
       "license_spdx_id": "NOASSERTION",
       "topics": [],
-      "last_verified_at": "2026-12-02T11:03:34Z"
+      "last_verified_at": "2026-12-05T20:46:07Z"
     },
     {
       "name": "agent-intelligence-ecosystem",
@@ -2367,7 +2388,7 @@
       "language": "Python",
       "license_spdx_id": "NOASSERTION",
       "topics": [],
-      "last_verified_at": "2026-12-02T11:03:34Z"
+      "last_verified_at": "2026-12-05T20:46:07Z"
     },
     {
       "name": "agent-policy-engine",
@@ -2394,7 +2415,7 @@
       "language": "Python",
       "license_spdx_id": "NOASSERTION",
       "topics": [],
-      "last_verified_at": "2026-12-02T11:03:34Z"
+      "last_verified_at": "2026-12-05T20:46:07Z"
     },
     {
       "name": "agent-resource-manifest",
@@ -2423,7 +2444,7 @@
       "language": "Python",
       "license_spdx_id": "NOASSERTION",
       "topics": [],
-      "last_verified_at": "2026-12-02T11:03:34Z"
+      "last_verified_at": "2026-12-05T20:46:07Z"
     },
     {
       "name": "agent-sandbox-security",
@@ -2455,7 +2476,7 @@
       "language": "Python",
       "license_spdx_id": "NOASSERTION",
       "topics": [],
-      "last_verified_at": "2026-12-02T11:03:34Z"
+      "last_verified_at": "2026-12-05T20:46:07Z"
     },
     {
       "name": "agent-schema-registry",
@@ -2482,7 +2503,7 @@
       "language": "Python",
       "license_spdx_id": "NOASSERTION",
       "topics": [],
-      "last_verified_at": "2026-12-02T11:03:34Z"
+      "last_verified_at": "2026-12-05T20:46:07Z"
     },
     {
       "name": "agent-secure-supply-chain",
@@ -2511,7 +2532,7 @@
       "language": "Python",
       "license_spdx_id": "NOASSERTION",
       "topics": [],
-      "last_verified_at": "2026-12-02T11:03:34Z"
+      "last_verified_at": "2026-12-05T20:46:07Z"
     },
     {
       "name": "agent-skill-library",
@@ -2541,7 +2562,7 @@
       "language": "Python",
       "license_spdx_id": "NOASSERTION",
       "topics": [],
-      "last_verified_at": "2026-12-02T11:03:34Z"
+      "last_verified_at": "2026-12-05T20:46:07Z"
     },
     {
       "name": "agent-tool-adapters",
@@ -2571,7 +2592,7 @@
       "language": "Python",
       "license_spdx_id": "NOASSERTION",
       "topics": [],
-      "last_verified_at": "2026-12-02T11:03:34Z"
+      "last_verified_at": "2026-12-05T20:46:07Z"
     },
     {
       "name": "agent-transport-gateway",
@@ -2601,7 +2622,7 @@
       "language": "Python",
       "license_spdx_id": "NOASSERTION",
       "topics": [],
-      "last_verified_at": "2026-12-02T11:03:34Z"
+      "last_verified_at": "2026-12-05T20:46:07Z"
     },
     {
       "name": "aix-codecs",
@@ -2629,7 +2650,7 @@
       "language": "Python",
       "license_spdx_id": "NOASSERTION",
       "topics": [],
-      "last_verified_at": "2026-12-02T11:03:34Z"
+      "last_verified_at": "2026-12-05T20:46:07Z"
     },
     {
       "name": "aix-core",
@@ -2660,7 +2681,7 @@
       "language": "Python",
       "license_spdx_id": "NOASSERTION",
       "topics": [],
-      "last_verified_at": "2026-12-02T11:03:34Z"
+      "last_verified_at": "2026-12-05T20:46:07Z"
     },
     {
       "name": "Huffman-Public-Archive-Topology",
@@ -2681,7 +2702,7 @@
       "language": null,
       "license_spdx_id": null,
       "topics": [],
-      "last_verified_at": "2026-12-02T11:03:34Z",
+      "last_verified_at": "2026-12-05T20:46:07Z",
       "upstream": "HuffmanMainNode/Huffman-Public-Archive-Topology",
       "upstream_url": "https://github.com/HuffmanMainNode/Huffman-Public-Archive-Topology"
     },
@@ -2711,7 +2732,7 @@
       "language": "Python",
       "license_spdx_id": "NOASSERTION",
       "topics": [],
-      "last_verified_at": "2026-12-02T11:03:34Z"
+      "last_verified_at": "2026-12-05T20:46:07Z"
     },
     {
       "name": "mrcakes931-ecosystem",
@@ -2738,7 +2759,7 @@
       "language": "Python",
       "license_spdx_id": "NOASSERTION",
       "topics": [],
-      "last_verified_at": "2026-12-02T11:03:34Z"
+      "last_verified_at": "2026-12-05T20:46:07Z"
     },
     {
       "name": "osint-collection-framework",
@@ -2771,7 +2792,7 @@
       "language": "Python",
       "license_spdx_id": "NOASSERTION",
       "topics": [],
-      "last_verified_at": "2026-12-02T11:03:34Z"
+      "last_verified_at": "2026-12-05T20:46:07Z"
     },
     {
       "name": "osint-entity-resolution",
@@ -2805,7 +2826,7 @@
       "language": "Python",
       "license_spdx_id": "NOASSERTION",
       "topics": [],
-      "last_verified_at": "2026-12-02T11:03:34Z"
+      "last_verified_at": "2026-12-05T20:46:07Z"
     },
     {
       "name": "osint-evidence-engine",
@@ -2836,7 +2857,7 @@
       "language": "Python",
       "license_spdx_id": "NOASSERTION",
       "topics": [],
-      "last_verified_at": "2026-12-02T11:03:34Z"
+      "last_verified_at": "2026-12-05T20:46:07Z"
     },
     {
       "name": "osint-source-registry",
@@ -2865,7 +2886,7 @@
       "language": "Python",
       "license_spdx_id": "NOASSERTION",
       "topics": [],
-      "last_verified_at": "2026-12-02T11:03:34Z"
+      "last_verified_at": "2026-12-05T20:46:07Z"
     },
     {
       "name": "PCakes303",
@@ -2888,7 +2909,7 @@
       "language": null,
       "license_spdx_id": null,
       "topics": [],
-      "last_verified_at": "2026-12-02T11:03:34Z"
+      "last_verified_at": "2026-12-05T20:46:07Z"
     },
     {
       "name": "swarm-coordination",
@@ -2918,7 +2939,7 @@
       "language": "Python",
       "license_spdx_id": "NOASSERTION",
       "topics": [],
-      "last_verified_at": "2026-12-02T11:03:34Z"
+      "last_verified_at": "2026-12-05T20:46:07Z"
     },
     {
       "name": "swarm-runtime",
@@ -2948,7 +2969,7 @@
       "language": "Python",
       "license_spdx_id": "NOASSERTION",
       "topics": [],
-      "last_verified_at": "2026-12-02T11:03:34Z"
+      "last_verified_at": "2026-12-05T20:46:07Z"
     },
     {
       "name": "swarm-state-mesh",
@@ -2977,7 +2998,7 @@
       "language": "Python",
       "license_spdx_id": "NOASSERTION",
       "topics": [],
-      "last_verified_at": "2026-12-02T11:03:34Z"
+      "last_verified_at": "2026-12-05T20:46:07Z"
     },
     {
       "name": "Cui-Bono-Audit-Tool-TestFork",
@@ -3001,7 +3022,7 @@
       "language": "JavaScript",
       "license_spdx_id": "MIT",
       "topics": [],
-      "last_verified_at": "2026-12-02T11:03:34Z",
+      "last_verified_at": "2026-12-05T20:46:07Z",
       "upstream": "HuffmanMainNode/Cui-Bono-Audit-Tool",
       "upstream_url": "https://github.com/HuffmanMainNode/Cui-Bono-Audit-Tool"
     },
@@ -3027,7 +3048,7 @@
       "language": "Python",
       "license_spdx_id": "MIT",
       "topics": [],
-      "last_verified_at": "2026-12-02T11:03:34Z",
+      "last_verified_at": "2026-12-05T20:46:07Z",
       "upstream": "HuffmanMainNode/Protocol-Helios",
       "upstream_url": "https://github.com/HuffmanMainNode/Protocol-Helios"
     },
@@ -3052,7 +3073,7 @@
       "language": null,
       "license_spdx_id": null,
       "topics": [],
-      "last_verified_at": "2026-12-02T11:03:34Z"
+      "last_verified_at": "2026-12-05T20:46:07Z"
     },
     {
       "name": "tushka-swarm-collective-ForkByMrCakes931",
@@ -3073,7 +3094,7 @@
       "language": "Python",
       "license_spdx_id": "Apache-2.0",
       "topics": [],
-      "last_verified_at": "2026-12-02T11:03:34Z",
+      "last_verified_at": "2026-12-05T20:46:07Z",
       "upstream": "TushkaLoLz31337/tushka-swarm-collective",
       "upstream_url": "https://github.com/TushkaLoLz31337/tushka-swarm-collective"
     },
@@ -3099,7 +3120,7 @@
       "language": null,
       "license_spdx_id": null,
       "topics": [],
-      "last_verified_at": "2026-12-02T11:03:34Z"
+      "last_verified_at": "2026-12-05T20:46:07Z"
     },
     {
       "name": "Curated-Modern-OSINT-Tools-ForkBy_Ryzean84",
@@ -3123,7 +3144,7 @@
       "language": "Python",
       "license_spdx_id": "MIT",
       "topics": [],
-      "last_verified_at": "2026-12-02T11:03:34Z",
+      "last_verified_at": "2026-12-05T20:46:07Z",
       "upstream": "HuffmanMainNode/Curated-Modern-OSINT-Tools",
       "upstream_url": "https://github.com/HuffmanMainNode/Curated-Modern-OSINT-Tools"
     },
@@ -3146,7 +3167,7 @@
       "language": "Python",
       "license_spdx_id": null,
       "topics": [],
-      "last_verified_at": "2026-12-02T11:03:34Z"
+      "last_verified_at": "2026-12-05T20:46:07Z"
     },
     {
       "name": "mesh-archivist-engine-ControlledFork-by-MrCakes931-",
@@ -3167,7 +3188,7 @@
       "language": null,
       "license_spdx_id": "Apache-2.0",
       "topics": [],
-      "last_verified_at": "2026-12-02T11:03:34Z",
+      "last_verified_at": "2026-12-05T20:46:07Z",
       "upstream": "HuffmanMainNode/mesh-archivist-engine",
       "upstream_url": "https://github.com/HuffmanMainNode/mesh-archivist-engine"
     },
@@ -3190,7 +3211,7 @@
       "language": "Python",
       "license_spdx_id": "Apache-2.0",
       "topics": [],
-      "last_verified_at": "2026-12-02T11:03:34Z"
+      "last_verified_at": "2026-12-05T20:46:07Z"
     },
     {
       "name": "repo-mesh-blueprint-ControlledFork-by-MrCakes931",
@@ -3211,7 +3232,7 @@
       "language": null,
       "license_spdx_id": "Apache-2.0",
       "topics": [],
-      "last_verified_at": "2026-12-02T11:03:34Z",
+      "last_verified_at": "2026-12-05T20:46:07Z",
       "upstream": "HuffmanMainNode/repo-mesh-blueprint",
       "upstream_url": "https://github.com/HuffmanMainNode/repo-mesh-blueprint"
     },
@@ -3243,7 +3264,7 @@
         "systems-architecture",
         "threat-telemetry"
       ],
-      "last_verified_at": "2026-12-02T11:03:34Z"
+      "last_verified_at": "2026-12-05T20:46:07Z"
     },
     {
       "name": "tushka-swarm-collective-ForkByRyzean84",
@@ -3264,7 +3285,7 @@
       "language": "Python",
       "license_spdx_id": "Apache-2.0",
       "topics": [],
-      "last_verified_at": "2026-12-02T11:03:34Z",
+      "last_verified_at": "2026-12-05T20:46:07Z",
       "upstream": "TushkaLoLz31337/tushka-swarm-collective",
       "upstream_url": "https://github.com/TushkaLoLz31337/tushka-swarm-collective"
     }

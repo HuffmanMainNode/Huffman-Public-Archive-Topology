@@ -1,19 +1,19 @@
 {
   "schema_version": "1.1.0",
-  "snapshot_date": "2026-12-02",
-  "last_verified_at": "2026-12-02T11:03:34Z",
+  "snapshot_date": "2026-12-05",
+  "last_verified_at": "2026-12-05T20:46:07Z",
   "scope": "All public repositories across the six configured accounts; private repositories are excluded.",
   "counts": {
     "account_count": 6,
-    "public_repositories": 126,
-    "original_project_repositories": 92,
+    "public_repositories": 127,
+    "original_project_repositories": 93,
     "upstream_forks": 27,
     "controlled_test_copies": 1,
     "profile_repositories": 6,
     "by_account": {
       "HuffmanMainNode": {
-        "public": 54,
-        "original_projects": 37,
+        "public": 55,
+        "original_projects": 38,
         "forks": 16,
         "controlled_test_copies": 0,
         "profiles": 1
@@ -55,8 +55,8 @@
       }
     },
     "main_account": {
-      "public_repositories": 54,
-      "original_projects": 37,
+      "public_repositories": 55,
+      "original_projects": 38,
       "upstream_forks": 16,
       "profiles": 1
     },
@@ -73,12 +73,12 @@
       "login": "HuffmanMainNode",
       "role": "Primary public portfolio and archive index",
       "url": "https://github.com/HuffmanMainNode",
-      "public_repositories": 54,
-      "original_projects": 37,
+      "public_repositories": 55,
+      "original_projects": 38,
       "forks": 16,
       "profile_repositories": 1,
       "controlled_test_copies": 0,
-      "last_verified_at": "2026-12-02T11:03:34Z"
+      "last_verified_at": "2026-12-05T20:46:07Z"
     },
     {
       "login": "PCakes303",
@@ -89,7 +89,7 @@
       "forks": 1,
       "profile_repositories": 1,
       "controlled_test_copies": 0,
-      "last_verified_at": "2026-12-02T11:03:34Z"
+      "last_verified_at": "2026-12-05T20:46:07Z"
     },
     {
       "login": "HuffmanRepositories",
@@ -100,7 +100,7 @@
       "forks": 0,
       "profile_repositories": 1,
       "controlled_test_copies": 0,
-      "last_verified_at": "2026-12-02T11:03:34Z"
+      "last_verified_at": "2026-12-05T20:46:07Z"
     },
     {
       "login": "midnightlolz31337",
@@ -111,7 +111,7 @@
       "forks": 3,
       "profile_repositories": 1,
       "controlled_test_copies": 0,
-      "last_verified_at": "2026-12-02T11:03:34Z"
+      "last_verified_at": "2026-12-05T20:46:07Z"
     },
     {
       "login": "roberthuffman",
@@ -122,7 +122,7 @@
       "forks": 3,
       "controlled_test_copies": 1,
       "profile_repositories": 1,
-      "last_verified_at": "2026-12-02T11:03:34Z"
+      "last_verified_at": "2026-12-05T20:46:07Z"
     },
     {
       "login": "Ryzean84",
@@ -133,7 +133,7 @@
       "forks": 4,
       "profile_repositories": 1,
       "controlled_test_copies": 0,
-      "last_verified_at": "2026-12-02T11:03:34Z"
+      "last_verified_at": "2026-12-05T20:46:07Z"
     }
   ]
 }

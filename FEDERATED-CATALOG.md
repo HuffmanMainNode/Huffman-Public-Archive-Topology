@@ -4,11 +4,11 @@ Human-readable directory for the six-account public collection. Repository names
 
 ## Collection at a glance
 
-- Snapshot: 2026-12-02
-- Last verified: 2026-12-02T11:03:34Z
+- Snapshot: 2026-12-05
+- Last verified: 2026-12-05T20:46:07Z
 - Accounts: 6
-- Public repositories: 126
-- Original project repositories (including portfolio index): 92
+- Public repositories: 127
+- Original project repositories (including portfolio index): 93
 - GitHub-confirmed upstream forks: 27
 - Controlled test copies: 1
 - Profile repositories: 6
@@ -17,7 +17,7 @@ Human-readable directory for the six-account public collection. Repository names
 
 | Account | Public repositories | Collection role |
 |---|---:|---|
-| [HuffmanMainNode](https://github.com/HuffmanMainNode) | 54 | Primary public portfolio and archive index |
+| [HuffmanMainNode](https://github.com/HuffmanMainNode) | 55 | Primary public portfolio and archive index |
 | [PCakes303](https://github.com/PCakes303) | 34 | MrCakes931 Agent Intelligence Ecosystem; canonical control plane, agent foundations, protocols, swarm, OSINT/evidence, adoption, and governance |
 | [HuffmanRepositories](https://github.com/HuffmanRepositories) | 12 | Public ecosystem directory, interoperability research, mission, and synthetic agent reliability fixtures |
 | [midnightlolz31337](https://github.com/midnightlolz31337) | 14 | ELITE evidence/provenance protocol, ingestion, discovery commons, and federated ecosystem atlas |
@@ -52,6 +52,7 @@ Primary public portfolio and archive index
 | [Halloween-OSINT-2026](https://github.com/HuffmanMainNode/Halloween-OSINT-2026) | original project | Archive and evidence | Practical, local-first OSINT tools for human investigators and autonomous agents. | Not applicable / not recorded |
 | [Halloween2-OSINT-2026](https://github.com/HuffmanMainNode/Halloween2-OSINT-2026) | original project | Archive and evidence | No description supplied; consult the repository README. | Not applicable / not recorded |
 | [Happy-Halloween-2026](https://github.com/HuffmanMainNode/Happy-Halloween-2026) | original project | Community index | Open-source OSINT community announcement and project index. | Not applicable / not recorded |
+| [Huffman-Cryptographic-Readiness-Kit](https://github.com/HuffmanMainNode/Huffman-Cryptographic-Readiness-Kit) | original project | Unclassified | Open-source local-first post-quantum cryptographic readiness, migration, AI-resilient security, hardware and firmware assessment, and verifiable deployment toolkit | Not applicable / not recorded |
 | [Huffman-Cyber-Observatory](https://github.com/HuffmanMainNode/Huffman-Cyber-Observatory) | original project | Defensive security | Defensive cybersecurity scanning, vulnerability intelligence, cryptographic tools, and AI-agent-ready security research. | Not applicable / not recorded |
 | [Huffman-Defensive-Intelligence](https://github.com/HuffmanMainNode/Huffman-Defensive-Intelligence) | original project | Integration | Open-source integration layer for decentralized intelligence, agent communication, evidence provenance, and defensive security. | Not applicable / not recorded |
 | [Huffman-Network-Atlas-ForkByMrCakes931](https://github.com/HuffmanMainNode/Huffman-Network-Atlas-ForkByMrCakes931) | upstream fork | Unclassified | A federated, evidence-backed map of the Huffman Systems ecosystem, repositories, capabilities, dependencies, and provenance. Open Experiment enjoy. | [midnightlolz31337/Huffman-Network-Atlas](https://github.com/midnightlolz31337/Huffman-Network-Atlas) |
@@ -59,6 +60,7 @@ Primary public portfolio and archive index
 | [Huffman-Public-Archive-Topology](https://github.com/HuffmanMainNode/Huffman-Public-Archive-Topology) | portfolio index | Archive engineering | Public topology and architectural overlay of original HuffmanMainNode repositories, with external forks identified and linked separately. | Not applicable / not recorded |
 | [Huffman-Reverse-Intelligence](https://github.com/HuffmanMainNode/Huffman-Reverse-Intelligence) | original project | Research | Experimental evidence-driven reverse-engineering and technical-intelligence workbench initiative. | Not applicable / not recorded |
 | [HuffmanMainNode](https://github.com/HuffmanMainNode/HuffmanMainNode) | profile | Account/profile | Chief Architect Profile & Intelligence Architecture. | Not applicable / not recorded |
+| [Journalism-Tools-ForkByMrCakes931](https://github.com/HuffmanMainNode/Journalism-Tools-ForkByMrCakes931) | upstream fork | Unclassified | Controlled Fork. A portable, local-first toolkit for evidence provenance, source verification, reproducible public-interest research and correction tracking. | [Ryzean84/Open-Journalism-Evidence-Kit](https://github.com/Ryzean84/Open-Journalism-Evidence-Kit) |
 | [mesh-archivist-engine](https://github.com/HuffmanMainNode/mesh-archivist-engine) | original project | Archive engineering | Repository mesh archival and orchestration engine. | Not applicable / not recorded |
 | [Multi-Agent-Swarm-Guardrails](https://github.com/HuffmanMainNode/Multi-Agent-Swarm-Guardrails) | original project | Agent safety | Portable open-source safety infrastructure for autonomous agents and swarms. | Not applicable / not recorded |
 | [OI-Swarm-Intelligence](https://github.com/HuffmanMainNode/OI-Swarm-Intelligence) | original project | OIF research | Open Intelligence research for decentralized AI swarms and collective reasoning. | Not applicable / not recorded |
@@ -72,7 +74,6 @@ Primary public portfolio and archive index
 | [OIF-Systems-Intelligence](https://github.com/HuffmanMainNode/OIF-Systems-Intelligence) | original project | OIF research | Open computer and systems intelligence research. | Not applicable / not recorded |
 | [Open-Intelligence-Exchange](https://github.com/HuffmanMainNode/Open-Intelligence-Exchange) | original project | Exchange and protocol | Decentralized communication framework for independent AI systems and their builders. | Not applicable / not recorded |
 | [Open-Intelligence-Fabric](https://github.com/HuffmanMainNode/Open-Intelligence-Fabric) | original project | OIF foundation | Open standards, terminology, taxonomy, schemas, resource contracts, and interoperability foundation. | Not applicable / not recorded |
-| [Open-mouthed-in-service-CR-V-t--or-by-HuffmanMainNode-](https://github.com/HuffmanMainNode/Open-mouthed-in-service-CR-V-t--or-by-HuffmanMainNode-) | upstream fork | Unclassified | Controlled Fork. A portable, local-first toolkit for evidence provenance, source verification, reproducible public-interest research and correction tracking. | [Ryzean84/Open-Journalism-Evidence-Kit](https://github.com/Ryzean84/Open-Journalism-Evidence-Kit) |
 | [opencode-beta-MrCakes931-Testing](https://github.com/HuffmanMainNode/opencode-beta-MrCakes931-Testing) | upstream fork | Unclassified | This is a fork by MrCakes931 to test and review. | [anomalyco/opencode-beta](https://github.com/anomalyco/opencode-beta) |
 | [opentui-Fork-MrCakes931](https://github.com/HuffmanMainNode/opentui-Fork-MrCakes931) | upstream fork | Unclassified | OpenTUI is a library for building terminal user interfaces (TUIs). Fork by MrCakes931 on March 22nd, 2026. | [anomalyco/opentui](https://github.com/anomalyco/opentui) |
 | [OpenWorkSpace](https://github.com/HuffmanMainNode/OpenWorkSpace) | original project | Workspace | Secure, modular, local-first digital workshop. | Not applicable / not recorded |
@@ -87,7 +88,7 @@ Primary public portfolio and archive index
 | [tushka-swarm-collective-ForkByHuffmanMainNode](https://github.com/HuffmanMainNode/tushka-swarm-collective-ForkByHuffmanMainNode) | upstream fork | Unclassified | Open-source decentralized AI swarm collective- Public experiment | [TushkaLoLz31337/tushka-swarm-collective](https://github.com/TushkaLoLz31337/tushka-swarm-collective) |
 | [xdp-ingress-primitives](https://github.com/HuffmanMainNode/xdp-ingress-primitives) | original project | Defensive security | Linux XDP ingress filtering primitives. | Not applicable / not recorded |
 
-<sub>54 repository records in this account section.</sub>
+<sub>55 repository records in this account section.</sub>
 
 ### [PCakes303](https://github.com/PCakes303)
 
