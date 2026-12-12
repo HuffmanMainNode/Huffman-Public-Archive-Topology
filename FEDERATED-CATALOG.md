@@ -4,8 +4,8 @@ Human-readable directory for the six-account public collection. Repository names
 
 ## Collection at a glance
 
-- Snapshot: 2026-12-11
-- Last verified: 2026-12-11T06:02:22Z
+- Snapshot: 2026-12-12
+- Last verified: 2026-12-12T06:00:05Z
 - Accounts: 6
 - Public repositories: 127
 - Original project repositories (including portfolio index): 93
