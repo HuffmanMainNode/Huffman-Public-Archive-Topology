@@ -4,11 +4,11 @@ Human-readable directory for the six-account public collection. Repository names
 
 ## Collection at a glance
 
-- Snapshot: 2026-12-16
-- Last verified: 2026-12-16T21:17:21Z
+- Snapshot: 2026-12-17
+- Last verified: 2026-12-17T17:59:07Z
 - Accounts: 6
-- Public repositories: 127
-- Original project repositories (including portfolio index): 93
+- Public repositories: 140
+- Original project repositories (including portfolio index): 106
 - GitHub-confirmed upstream forks: 27
 - Controlled test copies: 1
 - Profile repositories: 6
@@ -17,7 +17,7 @@ Human-readable directory for the six-account public collection. Repository names
 
 | Account | Public repositories | Collection role |
 |---|---:|---|
-| [HuffmanMainNode](https://github.com/HuffmanMainNode) | 55 | Primary public portfolio and archive index |
+| [HuffmanMainNode](https://github.com/HuffmanMainNode) | 68 | Primary public portfolio and archive index |
 | [PCakes303](https://github.com/PCakes303) | 34 | MrCakes931 Agent Intelligence Ecosystem; canonical control plane, agent foundations, protocols, swarm, OSINT/evidence, adoption, and governance |
 | [HuffmanRepositories](https://github.com/HuffmanRepositories) | 12 | Public ecosystem directory, interoperability research, mission, and synthetic agent reliability fixtures |
 | [midnightlolz31337](https://github.com/midnightlolz31337) | 14 | ELITE evidence/provenance protocol, ingestion, discovery commons, and federated ecosystem atlas |
@@ -87,8 +87,21 @@ Primary public portfolio and archive index
 | [skills-service-ForkByMrCakes931-ZEROTRUST](https://github.com/HuffmanMainNode/skills-service-ForkByMrCakes931-ZEROTRUST) | upstream fork | Unclassified | SkillTree is a micro-learning gamification platform supporting the rapid integration of a gamified tool training approach into new and existing applications. | [NationalSecurityAgency/skills-service](https://github.com/NationalSecurityAgency/skills-service) |
 | [tushka-swarm-collective-ForkByHuffmanMainNode](https://github.com/HuffmanMainNode/tushka-swarm-collective-ForkByHuffmanMainNode) | upstream fork | Unclassified | Open-source decentralized AI swarm collective- Public experiment | [TushkaLoLz31337/tushka-swarm-collective](https://github.com/TushkaLoLz31337/tushka-swarm-collective) |
 | [xdp-ingress-primitives](https://github.com/HuffmanMainNode/xdp-ingress-primitives) | original project | Defensive security | Linux XDP ingress filtering primitives. | Not applicable / not recorded |
+| [XQC-ZERG-CODING-PROFILE](https://github.com/HuffmanMainNode/XQC-ZERG-CODING-PROFILE) | original project | Unclassified | Unofficial public-source technical research on xQc's emerging AI coding and Zerg workflow, with timecoded evidence, observations, and engineering analysis. | Not applicable / not recorded |
+| [ZERG-AGENT-CONTINUITY-CENTER](https://github.com/HuffmanMainNode/ZERG-AGENT-CONTINUITY-CENTER) | original project | Unclassified | Agent continuity, restoration, retirement, provenance, and permanent historical preservation for AI workers in the Zerg Coding ecosystem. | Not applicable / not recorded |
+| [ZERG-CODING-ECOSYSTEM](https://github.com/HuffmanMainNode/ZERG-CODING-ECOSYSTEM) | original project | Unclassified | Unified distribution, integration, and discovery layer for the Zerg Coding ecosystem | Not applicable / not recorded |
+| [ZERG-CODING-MASTER](https://github.com/HuffmanMainNode/ZERG-CODING-MASTER) | original project | Unclassified | Public master index and governance repository for the Zerg Coding open-source engineering ecosystem. | Not applicable / not recorded |
+| [ZERG-CODING-STANDARD](https://github.com/HuffmanMainNode/ZERG-CODING-STANDARD) | original project | Unclassified | The normative specification for Zerg Coding: multi-agent engineering roles, lifecycle, coordination, verification, and conformance. | Not applicable / not recorded |
+| [ZERG-FEEDBACK-ENGINE](https://github.com/HuffmanMainNode/ZERG-FEEDBACK-ENGINE) | original project | Unclassified | Multimodal human-in-the-loop feedback, visual references, playtest observations, correction tracking, and regression cycles. | Not applicable / not recorded |
+| [ZERG-HIVE-CORE](https://github.com/HuffmanMainNode/ZERG-HIVE-CORE) | original project | Unclassified | Local-first multi-agent orchestration engine for Zerg Coding: scheduling, leases, dependencies, handoffs, recovery, and runtime adapters. | Not applicable / not recorded |
+| [ZERG-OBSERVATORY](https://github.com/HuffmanMainNode/ZERG-OBSERVATORY) | original project | Unclassified | Agent observability, event ledger, worker health, task timelines, blocker detection, and evidence-backed progress reporting. | Not applicable / not recorded |
+| [ZERG-RESOURCE-GOVERNOR](https://github.com/HuffmanMainNode/ZERG-RESOURCE-GOVERNOR) | original project | Unclassified | Resource governance for AI swarms: concurrency, token budgets, model routing, CPU/RAM limits, backpressure, and cost attribution. | Not applicable / not recorded |
+| [ZERG-SAFE-WORKSPACES](https://github.com/HuffmanMainNode/ZERG-SAFE-WORKSPACES) | original project | Unclassified | Isolated worker workspaces, Git worktree management, file ownership, patch gates, rollback, and execution boundaries. | Not applicable / not recorded |
+| [ZERG-STUDIO](https://github.com/HuffmanMainNode/ZERG-STUDIO) | original project | Unclassified | Downloadable local-first desktop control center for Zerg Coding with project workspaces, runtime connectors, swarm controls, and verification views. | Not applicable / not recorded |
+| [ZERG-TASK-CONTRACTS](https://github.com/HuffmanMainNode/ZERG-TASK-CONTRACTS) | original project | Unclassified | Machine-readable task contracts, worker permissions, dependency graphs, budgets, handoffs, and evidence schemas for Zerg Coding. | Not applicable / not recorded |
+| [ZERG-WORKER-KIT](https://github.com/HuffmanMainNode/ZERG-WORKER-KIT) | original project | Unclassified | Portable AI worker skills, role manifests, context packets, handoff formats, and verification instructions for Zerg Coding. | Not applicable / not recorded |
 
-<sub>55 repository records in this account section.</sub>
+<sub>68 repository records in this account section.</sub>
 
 ### [PCakes303](https://github.com/PCakes303)
 
