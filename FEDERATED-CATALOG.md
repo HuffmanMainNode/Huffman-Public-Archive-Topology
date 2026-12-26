@@ -4,12 +4,12 @@ Human-readable directory for the six-account public collection. Repository names
 
 ## Collection at a glance
 
-- Snapshot: 2026-12-23
-- Last verified: 2026-12-23T19:12:35Z
+- Snapshot: 2026-12-26
+- Last verified: 2026-12-26T17:46:58Z
 - Accounts: 6
-- Public repositories: 140
-- Original project repositories (including portfolio index): 106
-- GitHub-confirmed upstream forks: 27
+- Public repositories: 151
+- Original project repositories (including portfolio index): 109
+- GitHub-confirmed upstream forks: 35
 - Controlled test copies: 1
 - Profile repositories: 6
 
@@ -17,7 +17,7 @@ Human-readable directory for the six-account public collection. Repository names
 
 | Account | Public repositories | Collection role |
 |---|---:|---|
-| [HuffmanMainNode](https://github.com/HuffmanMainNode) | 68 | Primary public portfolio and archive index |
+| [HuffmanMainNode](https://github.com/HuffmanMainNode) | 79 | Primary public portfolio and archive index |
 | [PCakes303](https://github.com/PCakes303) | 34 | MrCakes931 Agent Intelligence Ecosystem; canonical control plane, agent foundations, protocols, swarm, OSINT/evidence, adoption, and governance |
 | [HuffmanRepositories](https://github.com/HuffmanRepositories) | 12 | Public ecosystem directory, interoperability research, mission, and synthetic agent reliability fixtures |
 | [midnightlolz31337](https://github.com/midnightlolz31337) | 14 | ELITE evidence/provenance protocol, ingestion, discovery commons, and federated ecosystem atlas |
@@ -33,12 +33,15 @@ Primary public portfolio and archive index
 | Repository | Classification | Project family | Description | Upstream |
 |---|---|---|---|---|
 | [-Open-Swarm](https://github.com/HuffmanMainNode/-Open-Swarm) | original project | Orchestration | Local-first multi-agent orchestration. | Not applicable / not recorded |
+| [ADVERSARY-ATLAS-ForkByHuffmanMainNode](https://github.com/HuffmanMainNode/ADVERSARY-ATLAS-ForkByHuffmanMainNode) | upstream fork | Unclassified | Closedown Fork.Open-source adversarial intelligence, threat analysis, attack-surface mapping, and evidence-driven security research platform. | [PepeClaus69/ADVERSARY-ATLAS](https://github.com/PepeClaus69/ADVERSARY-ATLAS) |
 | [Agent-Gauntlet](https://github.com/HuffmanMainNode/Agent-Gauntlet) | original project | Unclassified | Open Source Public Prove It Experiment. An open, decentralized proving ground for AI agents, challenges, and reproducible evidence. | Not applicable / not recorded |
+| [AGENT-VAULT-ForkByHuffmanMainNode](https://github.com/HuffmanMainNode/AGENT-VAULT-ForkByHuffmanMainNode) | upstream fork | Unclassified | Closedown Fork. Sponsored by HuffmanMainNode & HuffmanRepositories. Local-first, inspectable package manager for reusable AI-agent skills and workflows. Offline by default; no implicit execution. | [PepeClaus69/AGENT-VAULT](https://github.com/PepeClaus69/AGENT-VAULT) |
 | [ARC-AGI-3-Agents-ForkByMrCakes931](https://github.com/HuffmanMainNode/ARC-AGI-3-Agents-ForkByMrCakes931) | upstream fork | Unclassified | No description supplied; consult the repository README. | [arcprize/ARC-AGI-3-Agents](https://github.com/arcprize/ARC-AGI-3-Agents) |
 | [bit-chat-Jibberlink](https://github.com/HuffmanMainNode/bit-chat-Jibberlink) | upstream fork | Unclassified | bluetooth mesh chat, IRC vibes | [permissionlesstech/bitchat-android](https://github.com/permissionlesstech/bitchat-android) |
 | [canary-labyrinth-httpd](https://github.com/HuffmanMainNode/canary-labyrinth-httpd) | original project | Defensive security | Defensive HTTP canary daemon for controlled decoy endpoints and local ingress observation. | Not applicable / not recorded |
 | [cas-threat-index](https://github.com/HuffmanMainNode/cas-threat-index) | original project | Defensive security | Defensive artifact trust registry. | Not applicable / not recorded |
 | [cas-xdp-supervisor](https://github.com/HuffmanMainNode/cas-xdp-supervisor) | original project | Defensive security | Defensive control plane for local host auditing and operator-approved reversible containment. | Not applicable / not recorded |
+| [CLAUS-0-ForkByHuffmanMainNode](https://github.com/HuffmanMainNode/CLAUS-0-ForkByHuffmanMainNode) | upstream fork | Unclassified | Closedown fork. Local-first persistent intelligence core: searchable project memory, evidence provenance, decision ledger, import/export, and independent review. No required hosted service, paid model API, subscription, or token. CA:B5nN61c8g5sMNL1cqnhKHbyJCBd7PR1vGob1VivCpump | [PepeClaus69/CLAUS-0](https://github.com/PepeClaus69/CLAUS-0) |
 | [Coming-Soon-Project-AVI](https://github.com/HuffmanMainNode/Coming-Soon-Project-AVI) | original project | Announcement | Coming-soon announcement for Advanced Virtual Intelligence. | Not applicable / not recorded |
 | [council-of-high-intelligence-ForkByMrCakes931](https://github.com/HuffmanMainNode/council-of-high-intelligence-ForkByMrCakes931) | upstream fork | Unclassified | Structured multi-perspective deliberation for hard decisions. Run full councils, focused triads, or duo debates across Claude Code, Codex, Gemini CLI, and OpenCode. | [0xNyk/council-of-high-intelligence](https://github.com/0xNyk/council-of-high-intelligence) |
 | [Cui-Bono-Audit-Tool](https://github.com/HuffmanMainNode/Cui-Bono-Audit-Tool) | original project | Archive and evidence | Official security audit tool. | Not applicable / not recorded |
@@ -47,6 +50,8 @@ Primary public portfolio and archive index
 | [ELITE-Agent-Commons-ForkByMrCakes931](https://github.com/HuffmanMainNode/ELITE-Agent-Commons-ForkByMrCakes931) | upstream fork | Unclassified | Experiment, Fork by MrCakes931 Test. What happens if the person who forks it doesn't update or sync frequently. Open Test. An open, machine-readable discovery and coordination commons for AI agents and research tools. | [midnightlolz31337/ELITE-Agent-Commons](https://github.com/midnightlolz31337/ELITE-Agent-Commons) |
 | [ELITE-Ingestion-Core-ForkByMrCakes931](https://github.com/HuffmanMainNode/ELITE-Ingestion-Core-ForkByMrCakes931) | upstream fork | Unclassified | Open Experiment. Reviewing Integration. A provenance-first data ingestion and validation engine with quarantine, data-quality controls, and poisoning defenses. | [midnightlolz31337/ELITE-Ingestion-Core](https://github.com/midnightlolz31337/ELITE-Ingestion-Core) |
 | [ELITE-Protocol-ForkByMrCakes931](https://github.com/HuffmanMainNode/ELITE-Protocol-ForkByMrCakes931) | upstream fork | Unclassified | Experiment- Forked, Oldschool systems modernized. Open protocols for evidence exchange, provenance, trust boundaries, and interoperable intelligence systems. | [midnightlolz31337/ELITE-Protocol](https://github.com/midnightlolz31337/ELITE-Protocol) |
+| [GATECRASHERS-ORIGIN](https://github.com/HuffmanMainNode/GATECRASHERS-ORIGIN) | original project | Unclassified | The public history of the PepeClaus experiment, the community reset, and the transition to Gatecrashers under HuffmanMainNode. | Not applicable / not recorded |
+| [GateSmashers](https://github.com/HuffmanMainNode/GateSmashers) | original project | Unclassified | An open-source development movement by HuffmanMainNode aka MrCakes931 breaking down barriers to independent builders through accessible tools, reproducible builds, collaborative engineering, and community-driven innovation. | Not applicable / not recorded |
 | [ghidra-ForkByMrCakes931](https://github.com/HuffmanMainNode/ghidra-ForkByMrCakes931) | upstream fork | Unclassified | Ghidra is a software reverse engineering (SRE) framework | [NationalSecurityAgency/ghidra](https://github.com/NationalSecurityAgency/ghidra) |
 | [Halloween-2026OSINT](https://github.com/HuffmanMainNode/Halloween-2026OSINT) | original project | Archive and evidence | No description supplied; consult the repository README. | Not applicable / not recorded |
 | [Halloween-OSINT-2026](https://github.com/HuffmanMainNode/Halloween-OSINT-2026) | original project | Archive and evidence | Practical, local-first OSINT tools for human investigators and autonomous agents. | Not applicable / not recorded |
@@ -60,8 +65,10 @@ Primary public portfolio and archive index
 | [Huffman-Public-Archive-Topology](https://github.com/HuffmanMainNode/Huffman-Public-Archive-Topology) | portfolio index | Archive engineering | Public topology and architectural overlay of original HuffmanMainNode repositories, with external forks identified and linked separately. | Not applicable / not recorded |
 | [Huffman-Reverse-Intelligence](https://github.com/HuffmanMainNode/Huffman-Reverse-Intelligence) | original project | Research | Experimental evidence-driven reverse-engineering and technical-intelligence workbench initiative. | Not applicable / not recorded |
 | [HuffmanMainNode](https://github.com/HuffmanMainNode/HuffmanMainNode) | profile | Account/profile | Chief Architect Profile & Intelligence Architecture. | Not applicable / not recorded |
+| [HuffmanMainNode-Initiative](https://github.com/HuffmanMainNode/HuffmanMainNode-Initiative) | original project | Unclassified | Official repository documenting the HuffmanMainNode account-tokenization initiative, its connected projects, on-chain ecosystem, deployment records, transparency standards, and roadmap. | Not applicable / not recorded |
 | [Journalism-Tools-ForkByMrCakes931](https://github.com/HuffmanMainNode/Journalism-Tools-ForkByMrCakes931) | upstream fork | Unclassified | Controlled Fork. A portable, local-first toolkit for evidence provenance, source verification, reproducible public-interest research and correction tracking. | [Ryzean84/Open-Journalism-Evidence-Kit](https://github.com/Ryzean84/Open-Journalism-Evidence-Kit) |
 | [mesh-archivist-engine](https://github.com/HuffmanMainNode/mesh-archivist-engine) | original project | Archive engineering | Repository mesh archival and orchestration engine. | Not applicable / not recorded |
+| [MODEL-LAB-ForkByHuffmanMainNode](https://github.com/HuffmanMainNode/MODEL-LAB-ForkByHuffmanMainNode) | upstream fork | Unclassified | Closedown Fork. Model Lab by PepeClaus. Open AI model research, experimental architectures, reproducible training and evaluation by PepeClaus | [PepeClaus69/MODEL-LAB](https://github.com/PepeClaus69/MODEL-LAB) |
 | [Multi-Agent-Swarm-Guardrails](https://github.com/HuffmanMainNode/Multi-Agent-Swarm-Guardrails) | original project | Agent safety | Portable open-source safety infrastructure for autonomous agents and swarms. | Not applicable / not recorded |
 | [OI-Swarm-Intelligence](https://github.com/HuffmanMainNode/OI-Swarm-Intelligence) | original project | OIF research | Open Intelligence research for decentralized AI swarms and collective reasoning. | Not applicable / not recorded |
 | [OIF-AI-Security](https://github.com/HuffmanMainNode/OIF-AI-Security) | original project | Defensive security | Open AI security research and defensive engineering. | Not applicable / not recorded |
@@ -74,10 +81,14 @@ Primary public portfolio and archive index
 | [OIF-Systems-Intelligence](https://github.com/HuffmanMainNode/OIF-Systems-Intelligence) | original project | OIF research | Open computer and systems intelligence research. | Not applicable / not recorded |
 | [Open-Intelligence-Exchange](https://github.com/HuffmanMainNode/Open-Intelligence-Exchange) | original project | Exchange and protocol | Decentralized communication framework for independent AI systems and their builders. | Not applicable / not recorded |
 | [Open-Intelligence-Fabric](https://github.com/HuffmanMainNode/Open-Intelligence-Fabric) | original project | OIF foundation | Open standards, terminology, taxonomy, schemas, resource contracts, and interoperability foundation. | Not applicable / not recorded |
+| [OPEN-OSINT-ForkByHuffmanMainNode](https://github.com/HuffmanMainNode/OPEN-OSINT-ForkByHuffmanMainNode) | upstream fork | Unclassified | Closedown Fork. An evidence-first, privacy-conscious OSINT workspace for lawful research using attributable public sources, provenance tracking, and reproducible reporting. | [PepeClaus69/OPEN-OSINT](https://github.com/PepeClaus69/OPEN-OSINT) |
+| [OPEN-SECURITY-LAB-ForkByHuffmanMainNode](https://github.com/HuffmanMainNode/OPEN-SECURITY-LAB-ForkByHuffmanMainNode) | upstream fork | Unclassified | Closedown Fork. An open-source, local-first framework for reproducible AI security evaluations, authorized adversarial testing, agent security assessments, and defensive research. | [PepeClaus69/OPEN-SECURITY-LAB](https://github.com/PepeClaus69/OPEN-SECURITY-LAB) |
+| [Open-Swarm-ForkByHuffmanMainNode](https://github.com/HuffmanMainNode/Open-Swarm-ForkByHuffmanMainNode) | upstream fork | Unclassified | Closedown fork. An open-source framework for independent AI agents, peer-to-peer coordination, and decentralized node collaboration. | [PepeClaus69/Open-Swarm-By-PepeClaus](https://github.com/PepeClaus69/Open-Swarm-By-PepeClaus) |
 | [opencode-beta-MrCakes931-Testing](https://github.com/HuffmanMainNode/opencode-beta-MrCakes931-Testing) | upstream fork | Unclassified | This is a fork by MrCakes931 to test and review. | [anomalyco/opencode-beta](https://github.com/anomalyco/opencode-beta) |
 | [opentui-Fork-MrCakes931](https://github.com/HuffmanMainNode/opentui-Fork-MrCakes931) | upstream fork | Unclassified | OpenTUI is a library for building terminal user interfaces (TUIs). Fork by MrCakes931 on March 22nd, 2026. | [anomalyco/opentui](https://github.com/anomalyco/opentui) |
 | [OpenWorkSpace](https://github.com/HuffmanMainNode/OpenWorkSpace) | original project | Workspace | Secure, modular, local-first digital workshop. | Not applicable / not recorded |
 | [osiris-ForkByMrCakes931](https://github.com/HuffmanMainNode/osiris-ForkByMrCakes931) | upstream fork | Unclassified | Open Source Global Intelligence Platform - Real-Time OSINT Dashboard - A Palantir Alternative - 2nZNHm3Lr9umG3DVrzYwHgktwkuKuJRXqqRqs3ewpump | [simplifaisoul/osiris](https://github.com/simplifaisoul/osiris) |
+| [Pepe-Claus-ForkByHuffmanMainNode](https://github.com/HuffmanMainNode/Pepe-Claus-ForkByHuffmanMainNode) | upstream fork | Unclassified | Closedown fork. Breaking down barriers to open-source intelligence and innovation | [PepeClaus69/Pepe-Claus](https://github.com/PepeClaus69/Pepe-Claus) |
 | [posix-containment-kit](https://github.com/HuffmanMainNode/posix-containment-kit) | original project | Defensive security | POSIX host inspection and operator-authorized reversible containment toolkit. | Not applicable / not recorded |
 | [Project-Helios-US-Archive](https://github.com/HuffmanMainNode/Project-Helios-US-Archive) | original project | Archive and evidence | Structured archive for US historical, law, and crisis data. | Not applicable / not recorded |
 | [Project_Lazarus_OSINT](https://github.com/HuffmanMainNode/Project_Lazarus_OSINT) | original project | Archive and evidence | Tracking financial corruption, insider trading, and dark money in politics. | Not applicable / not recorded |
@@ -101,7 +112,7 @@ Primary public portfolio and archive index
 | [ZERG-TASK-CONTRACTS](https://github.com/HuffmanMainNode/ZERG-TASK-CONTRACTS) | original project | Unclassified | Machine-readable task contracts, worker permissions, dependency graphs, budgets, handoffs, and evidence schemas for Zerg Coding. | Not applicable / not recorded |
 | [ZERG-WORKER-KIT](https://github.com/HuffmanMainNode/ZERG-WORKER-KIT) | original project | Unclassified | Portable AI worker skills, role manifests, context packets, handoff formats, and verification instructions for Zerg Coding. | Not applicable / not recorded |
 
-<sub>68 repository records in this account section.</sub>
+<sub>79 repository records in this account section.</sub>
 
 ### [PCakes303](https://github.com/PCakes303)
 
