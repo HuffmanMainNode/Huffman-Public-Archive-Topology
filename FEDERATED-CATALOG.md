@@ -4,12 +4,12 @@ Human-readable directory for the six-account public collection. Repository names
 
 ## Collection at a glance
 
-- Snapshot: 2026-12-26
-- Last verified: 2026-12-26T17:46:58Z
+- Snapshot: 2026-12-28
+- Last verified: 2026-12-28T22:50:26Z
 - Accounts: 6
-- Public repositories: 151
+- Public repositories: 152
 - Original project repositories (including portfolio index): 109
-- GitHub-confirmed upstream forks: 35
+- GitHub-confirmed upstream forks: 36
 - Controlled test copies: 1
 - Profile repositories: 6
 
@@ -17,7 +17,7 @@ Human-readable directory for the six-account public collection. Repository names
 
 | Account | Public repositories | Collection role |
 |---|---:|---|
-| [HuffmanMainNode](https://github.com/HuffmanMainNode) | 79 | Primary public portfolio and archive index |
+| [HuffmanMainNode](https://github.com/HuffmanMainNode) | 80 | Primary public portfolio and archive index |
 | [PCakes303](https://github.com/PCakes303) | 34 | MrCakes931 Agent Intelligence Ecosystem; canonical control plane, agent foundations, protocols, swarm, OSINT/evidence, adoption, and governance |
 | [HuffmanRepositories](https://github.com/HuffmanRepositories) | 12 | Public ecosystem directory, interoperability research, mission, and synthetic agent reliability fixtures |
 | [midnightlolz31337](https://github.com/midnightlolz31337) | 14 | ELITE evidence/provenance protocol, ingestion, discovery commons, and federated ecosystem atlas |
@@ -57,6 +57,7 @@ Primary public portfolio and archive index
 | [Halloween-OSINT-2026](https://github.com/HuffmanMainNode/Halloween-OSINT-2026) | original project | Archive and evidence | Practical, local-first OSINT tools for human investigators and autonomous agents. | Not applicable / not recorded |
 | [Halloween2-OSINT-2026](https://github.com/HuffmanMainNode/Halloween2-OSINT-2026) | original project | Archive and evidence | No description supplied; consult the repository README. | Not applicable / not recorded |
 | [Happy-Halloween-2026](https://github.com/HuffmanMainNode/Happy-Halloween-2026) | original project | Community index | Open-source OSINT community announcement and project index. | Not applicable / not recorded |
+| [honeycade-TestForkByHuffmanMainNode](https://github.com/HuffmanMainNode/honeycade-TestForkByHuffmanMainNode) | upstream fork | Unclassified | Test fork by HuffmanMainNode. A hidden game and fake records that catch, alert on, and lock out AI hacking agents | [nickisanders/honeycade](https://github.com/nickisanders/honeycade) |
 | [Huffman-Cryptographic-Readiness-Kit](https://github.com/HuffmanMainNode/Huffman-Cryptographic-Readiness-Kit) | original project | Unclassified | Open-source local-first post-quantum cryptographic readiness, migration, AI-resilient security, hardware and firmware assessment, and verifiable deployment toolkit | Not applicable / not recorded |
 | [Huffman-Cyber-Observatory](https://github.com/HuffmanMainNode/Huffman-Cyber-Observatory) | original project | Defensive security | Defensive cybersecurity scanning, vulnerability intelligence, cryptographic tools, and AI-agent-ready security research. | Not applicable / not recorded |
 | [Huffman-Defensive-Intelligence](https://github.com/HuffmanMainNode/Huffman-Defensive-Intelligence) | original project | Integration | Open-source integration layer for decentralized intelligence, agent communication, evidence provenance, and defensive security. | Not applicable / not recorded |
@@ -112,7 +113,7 @@ Primary public portfolio and archive index
 | [ZERG-TASK-CONTRACTS](https://github.com/HuffmanMainNode/ZERG-TASK-CONTRACTS) | original project | Unclassified | Machine-readable task contracts, worker permissions, dependency graphs, budgets, handoffs, and evidence schemas for Zerg Coding. | Not applicable / not recorded |
 | [ZERG-WORKER-KIT](https://github.com/HuffmanMainNode/ZERG-WORKER-KIT) | original project | Unclassified | Portable AI worker skills, role manifests, context packets, handoff formats, and verification instructions for Zerg Coding. | Not applicable / not recorded |
 
-<sub>79 repository records in this account section.</sub>
+<sub>80 repository records in this account section.</sub>
 
 ### [PCakes303](https://github.com/PCakes303)
 
